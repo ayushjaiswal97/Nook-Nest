@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f8f7f4" />
+    <meta
+      name="description"
+      content="Discover thoughtful everyday essentials at Nook & Nest. Shop curated finds for your home, wardrobe, and more."
+    />
+    <title>Nook & Nest — Find your everyday</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="announcement-bar">
+      A little something extra: free shipping on orders over ₹999
+    </div>
+
+    <header class="site-header">
+      <nav class="navigation page-shell" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="Nook and Nest home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none">
+              <path
+                d="M5 14.5 16 5l11 9.5V27H5V14.5Z"
+                stroke="currentColor"
+                stroke-width="2.2"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M12 27v-8h8v8M10 14h.01M22 14h.01"
+                stroke="currentColor"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </span>
+          <span class="brand-name">nook<span>&</span>nest</span>
+        </a>
+
+        <div class="nav-links">
+          <a class="nav-link" href="#home">Home</a>
+          <a class="nav-link" href="#products">Shop all</a>
+        </div>
+
+        <label class="search-box">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle
+              cx="10.8"
+              cy="10.8"
+              r="6.8"
+              stroke="currentColor"
+              stroke-width="1.8"
+            />
+            <path
+              d="m16 16 4.2 4.2"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+            />
+          </svg>
+          <input
+            id="search-input"
+            type="search"
+            placeholder="Search for something lovely..."
+            autocomplete="off"
+            aria-label="Search products"
+          />
+          <kbd>⌘ K</kbd>
+        </label>
+
+        <button
+          class="cart-trigger"
+          id="cart-trigger"
+          type="button"
+          aria-label="Open shopping bag, 0 items"
+        >
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path
+              d="M5 8h14l1.2 12H3.8L5 8Z"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M9 9V6a3 3 0 0 1 6 0v3"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+            />
+          </svg>
+          <span class="cart-label">Bag</span>
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero page-shell" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <span class="eyebrow"
+            ><span class="eyebrow-dot"></span> THE LITTLE THINGS, MADE
+            BETTER</span
+          >
+          <h1 id="hero-title">Find your<br />everyday <em>lovely.</em></h1>
+          <p>
+            Thoughtful finds for slower mornings, cozier corners, and all the
+            in-between moments.
+          </p>
+          <a class="button button-dark hero-button" href="#products"
+            >Explore the collection <span aria-hidden="true">↗</span></a
+          >
+          <div class="hero-note">
+            <span class="avatar-stack" aria-hidden="true"
+              ><i>M</i><i>A</i><i>R</i></span
+            ><span>Loved by <strong>2,400+</strong> happy homes</span>
+          </div>
+        </div>
+        <div
+          class="hero-art"
+          role="img"
+          aria-label="A warm, sunlit living room with thoughtfully chosen home decor"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1400&q=85"
+            alt=""
+          />
+          <div class="hero-sticker">
+            <span>made for</span><strong>your<br />kind of<br />everyday</strong
+            ><span class="sticker-star" aria-hidden="true">✳</span>
+          </div>
+          <div class="hero-image-caption">
+            <span class="caption-line"></span> LITTLE JOYS, EVERY DAY
+          </div>
+        </div>
+        <span class="hero-decoration" aria-hidden="true">✳</span>
+      </section>
+
+      <section
+        class="shop-section page-shell"
+        id="products"
+        aria-labelledby="shop-title"
+      >
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow section-eyebrow">A GOOD PLACE TO START</span>
+            <h2 id="shop-title">The feel-good <em>finds</em></h2>
+          </div>
+          <p>
+            A few things we think you'll love.<br />Go on, take a look around.
+          </p>
+        </div>
+
+        <div class="shop-toolbar">
+          <div
+            class="category-list"
+            id="category-list"
+            role="group"
+            aria-label="Filter by category"
+          >
+            <button
+              type="button"
+              class="category-chip active"
+              data-category="All Products"
+              aria-pressed="true"
+            >
+              Everything <span class="chip-sparkle">✳</span>
+            </button>
+            <button
+              type="button"
+              class="category-chip"
+              data-category="Electronics"
+              aria-pressed="false"
+            >
+              Electronics
+            </button>
+            <button
+              type="button"
+              class="category-chip"
+              data-category="Fashion"
+              aria-pressed="false"
+            >
+              Fashion
+            </button>
+            <button
+              type="button"
+              class="category-chip"
+              data-category="Accessories"
+              aria-pressed="false"
+            >
+              Accessories
+            </button>
+            <button
+              type="button"
+              class="category-chip"
+              data-category="Home Appliances"
+              aria-pressed="false"
+            >
+              Home Appliances
+            </button>
+            <button
+              type="button"
+              class="category-chip"
+              data-category="Footwear"
+              aria-pressed="false"
+            >
+              Footwear
+            </button>
+          </div>
+          <label class="sort-control">
+            <span>Sort by</span>
+            <select id="sort-select" aria-label="Sort products">
+              <option value="featured">Featured</option>
+              <option value="price-low">Price: low to high</option>
+              <option value="price-high">Price: high to low</option>
+            </select>
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path
+                d="m4 6 4 4 4-4"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </label>
+        </div>
+
+        <div class="results-line" aria-live="polite">
+          <p id="results-count">Showing all products</p>
+          <span
+            ><span class="results-dot"></span> A collection of good things</span
+          >
+        </div>
+        <div class="product-grid" id="product-grid"></div>
+        <div class="empty-results" id="empty-results" hidden>
+          <span aria-hidden="true">⌕</span>
+          <h3>No lovely finds just yet</h3>
+          <p>Try another search or choose a different category.</p>
+          <button class="text-button" id="clear-filters" type="button">
+            Clear filters <span aria-hidden="true">↗</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="little-note page-shell" aria-label="Our promise">
+        <span class="note-flower" aria-hidden="true">✳</span>
+        <p>
+          Good things should feel good.
+          <em>From the first click to the doorstep.</em>
+        </p>
+        <span class="note-flower note-flower-end" aria-hidden="true">✳</span>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner page-shell">
+        <a class="brand footer-brand" href="#home">
+          <span class="brand-mark" aria-hidden="true"
+            ><svg viewBox="0 0 32 32" fill="none">
+              <path
+                d="M5 14.5 16 5l11 9.5V27H5V14.5Z"
+                stroke="currentColor"
+                stroke-width="2.2"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M12 27v-8h8v8"
+                stroke="currentColor"
+                stroke-width="2.2"
+                stroke-linejoin="round"
+              /></svg
+          ></span>
+          <span class="brand-name">nook<span>&</span>nest</span>
+        </a>
+        <p>Thoughtful little things for wherever you call home.</p>
+        <span>© 2025 nook&nest. Made with a little extra love.</span>
+      </div>
+    </footer>
+
+    <div class="drawer-backdrop" id="drawer-backdrop"></div>
+    <aside
+      class="cart-drawer"
+      id="cart-drawer"
+      aria-label="Shopping bag"
+      aria-hidden="true"
+    >
+      <div class="drawer-header">
+        <div>
+          <span class="eyebrow">YOUR LITTLE COLLECTION</span>
+          <h2>Your bag <span id="drawer-item-count">(0)</span></h2>
+        </div>
+        <button
+          class="icon-button close-drawer"
+          id="close-drawer"
+          type="button"
+          aria-label="Close shopping bag"
+        >
+          ×
+        </button>
+      </div>
+      <div class="shipping-progress" id="shipping-progress"></div>
+      <div class="cart-items" id="cart-items"></div>
+      <div class="empty-cart" id="empty-cart">
+        <span aria-hidden="true">♡</span>
+        <h3>Your bag's feeling a little light</h3>
+        <p>Let's find something to make your day.</p>
+        <button class="button button-dark" id="continue-shopping" type="button">
+          Explore the finds
+        </button>
+      </div>
+      <div class="cart-summary" id="cart-summary">
+        <div class="summary-row">
+          <span>Subtotal</span><strong id="cart-subtotal">₹0</strong>
+        </div>
+        <div class="summary-row">
+          <span>Shipping</span><strong id="cart-shipping">₹0</strong>
+        </div>
+        <div class="summary-row total-row">
+          <span>Total</span><strong id="cart-total">₹0</strong>
+        </div>
+        <p class="tax-note">Inclusive of all taxes. Good choice, by the way.</p>
+        <button
+          class="button button-dark checkout-button"
+          id="checkout-button"
+          type="button"
+        >
+          Continue to checkout <span aria-hidden="true">→</span>
+        </button>
+        <button class="clear-cart-button" id="clear-cart" type="button">
+          Clear your bag
+        </button>
+      </div>
+    </aside>
+
+    <dialog
+      class="product-dialog"
+      id="product-dialog"
+      aria-labelledby="detail-name"
+    >
+      <button
+        class="icon-button dialog-close"
+        type="button"
+        data-close-dialog
+        aria-label="Close product details"
+      >
+        ×
+      </button>
+      <div id="product-detail-content"></div>
+    </dialog>
+
+    <dialog
+      class="checkout-dialog"
+      id="checkout-dialog"
+      aria-labelledby="checkout-title"
+    >
+      <button
+        class="icon-button dialog-close"
+        type="button"
+        data-close-dialog
+        aria-label="Close checkout"
+      >
+        ×
+      </button>
+      <div class="checkout-content" id="checkout-content"></div>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
